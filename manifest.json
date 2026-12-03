@@ -1,12 +1,12 @@
 {
   "name": "APP SCHOOL - TEACHER'S ASSISTANT",
-  "short_name": "AppShool",
-  "description": "Ứng dụng quản lý các khoản chi tiêu của gia đình",
+  "short_name": "AppSchool",
+  "description": "Hệ thống quản lý học sinh tiểu học và tích hợp tiện ích giáo dục",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#1e40af",
-  "theme_color": "#1e40af",
+  "background_color": "#0e3b7a",
+  "theme_color": "#0e3b7a",
   "orientation": "portrait",
   "icons": [
     {
