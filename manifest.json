@@ -1,5 +1,5 @@
 {
-  "name": "APP SCHOOL - TEACHER'S ASSISTANT",
+  "name": "AppSchool",
   "short_name": "AppSchool",
   "description": "Hệ thống quản lý học sinh tiểu học và tích hợp tiện ích giáo dục",
   "start_url": "./index.html",
